@@ -34,6 +34,7 @@
 - [Scikit-learn](https://scikit-learn.org/stable/) - A Python library for machine learning, featuring various classification, regression, and clustering algorithms.
 - [Keras](https://keras.io/) - A high-level neural networks API, written in Python and capable of running on top of TensorFlow or Theano.
 - [OpenAI Gym](https://www.gymlibrary.dev/) - A toolkit for developing and comparing reinforcement learning algorithms.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (keyless hosted docs + Ed25519 prepaid spend), OpenAPI 3.0.3, and cross-IDE Agent Skill for virtual Visa/Mastercard cards, 150+ country eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## Machine Learning
 
